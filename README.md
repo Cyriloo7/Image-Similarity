@@ -76,13 +76,13 @@ pip install torch torchvision scikit-learn pillow numpy tqdm matplotlib
     DEVICE        = torch.device('cuda' if torch.cuda.is_available() else 'cpu')
     # ===========================
    ```
-  Run the script:
+   Run the script:
    ```bash
-    python find_similar_images_of_a_image.py
+      python find_similar_images_of_a_image.py
    ```
-
-  - A folder named top_matches_per_query/ will be created.
-  - Each query image gets its own subdirectory containing the top-𝑘 similar matches.
+   
+   - A folder named top_matches_per_query/ will be created.
+   - Each query image gets its own subdirectory containing the top-𝑘 similar matches.
 
    
    
